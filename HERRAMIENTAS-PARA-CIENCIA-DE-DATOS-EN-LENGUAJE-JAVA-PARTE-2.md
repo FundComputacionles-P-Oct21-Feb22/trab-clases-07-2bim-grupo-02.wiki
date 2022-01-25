@@ -28,3 +28,5 @@ https://images.sftcdn.net/images/t_app-cover-l,f_auto/p/826250b0-9b37-11e6-8b3b-
 ![https://img.utdstc.com/screen/059/357/059357fabacfd6f1efd46d891863a50f25920056665e9e5e21d0ec9f8b45e5f2:200](https://img.utdstc.com/screen/059/357/059357fabacfd6f1efd46d891863a50f25920056665e9e5e21d0ec9f8b45e5f2:200)
 # Bibliografía:
 ### https://www.iebschool.com/blog/herramientas-desarrolladores-java-tecnologia/#gestion
+### https://mappinggis.com/2019/07/lenguajes-de-programacion-para-realizar-ciencia-de-datos/
+### https://cambiodigital-ol.com/2019/06/6-herramientas-que-facilitan-la-ciencia-de-datos/
