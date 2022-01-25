@@ -4,20 +4,27 @@ A continuación, presentamos algunas de las herramientas más utilizadas por los
 ## Herramientas SaaS de análisis de logs
 GoAccess es un software de código abierto que nos permitirá analizar en tiempo real todos los logs de diferentes servicios del sistema operativo donde lo instalemos. Gracias a esta herramienta, podremos tener bajo control los principales servicios web del sistema echando un vistazo a todos los logs.
 ### SPLUNK
+![](https://www.bing.com/th?id=AMMS_fc96be34504f88a199b2f2ce03afe25a&w=110&h=110&c=7&rs=1&qlt=95&pcl=f9f9f9&o=6&cdv=1&pid=16.1)
+
 Esta herramienta cuenta con cientos de aplicaciones para que podamos entender cualquier formato de información de log, desde la seguridad hasta la inteligencia analítica empresarial (business analytics), hasta el monitoreo de la infraestructura.
 Esta herramienta presenta dos inconvenientes, uno que resulta costosa tanto a nivel de implementación como monetario, y se trata de una herramienta no gratuita y su precio es elevado.
 ### SUMO LOGIC
-![](https://www.whatasoftware.com/app/webroot/img/software/original/1455267320_sumologic3.png)
+![](https://www.bing.com/th?id=Afa09e85cc6dd13288d0e7abb2ef95c95&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
 
 Esta herramienta es una gran solución para el manejo de logs empresariales, puesto que permite reducir, buscar y gestionar grandes cantidades de datos. Esta es más sencilla de utilizar que Splunk, puesto que dispone de un servicio en la nube.
 El problema principal es que esta está compartida por todas las herramientas de análisis de logs SaaS, y reside en que es necesario llevar los datos al servicio para que sea posible hacer algo con ellos. Por tanto, esto puede suponer que es “peligroso” subir datos personales o información sensible, puede existir un retraso desde que los datos son registrados y el momento que se hacen visibles.
 ### LOGGLY
-![](https://th.bing.com/th/id/R.0247afc24e5f2ba471d46f7b8caa4701?rik=bx0jaCbQguNrtg&pid=ImgRaw&r=0)
+![](https://www.bing.com/th?id=A93db7d19736d227ff5380ab6efafe58e&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
+
 Esta herramienta tiene como finalidad a ayudar a los desarrolladores a encontrar y resolver problemas operacionales, como por ejemplo tareas como la creación de un desempeño personalizado y paneles de administración.
 Por tanto, es una herramienta muy útil para los desarrolladores que pueden realizar análisis sintáctico de los datos provenientes de nuestras aplicaciones.
 ### PAPERTRAILS
+![](https://www.bing.com/th?id=AMMS_S_70289a5c-eb6a-4589-5de3-db4e5c9eb38e&w=110&h=110&c=7&rs=1&qlt=95&pcl=f9f9f9&o=6&cdv=1&pid=16.1)
+
 Con esta herramienta podremos realizar búsquedas y consultas en los logs desde varias plataformas, por tanto, se podría definir como una herramienta ideal para realizar seguimiento de los logs en la nube. No obstante, se debe tener en cuenta, que se trata de una aplicación puramente de texto.
 ### SPLUNK-STORM
+![](https://www.bing.com/th?id=AMMS_fc96be34504f88a199b2f2ce03afe25a&w=110&h=110&c=7&rs=1&qlt=95&pcl=f9f9f9&o=6&cdv=1&pid=16.1)
+
 Esta herramienta se puede decir que es la hermana menor de Saas de Splunk, puesto que esta permite experimentar con Splunk sin necesidad de instalar el software. Sin embargo, a diferencia de Splunk, tiene una cantidad de datos limitada.
 ## Herramientas de análisis código abierto
 Las herramientas open source o de código abierto y de software libre son softwares desarrollados y distribuidos con una licencia que permite que cualquier persona pueda ver el código y utilizarlo libremente, sin restricciones.
@@ -60,14 +67,22 @@ Se trata de una plataforma de desarrollo colaborativo para alojar proyectos util
 ## Herramientas Open-Source
 Las herramientas Open Source son aquellas aplicaciones informáticas que muestran, o dejan abierto, el código fuente con el que están construidas. Se trata de un concepto de desarrollo colaborativo que permite usar, copiar y modificar programas por parte del usuario logrando con ello mejorar de manera progresiva estas aplicaciones.
 ### APACHE ANT
+![](https://www.bing.com/th?id=Afe735d4b97d0b210f808c64b36204ebe&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
+
 Es una herramienta usada en programación para llevar a cabo tareas mecánicas y repetitivas, normalmente durante la fase de compilación y construcción. Una de las ventajas de Apache Ant es que no depende de las órdenes del Shell de cada sistema operativo, sino que se basa en archivos de configuración XML. Por tanto, se trata de una multi-plataforma.
 ### APACHE MAVEN
+![](https://www.bing.com/th?id=A6b904fc1656ecdde29b0b1b4a4216840&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
+
 Apache Maven está pensada para la gestión y construcción de proyectos java. Tiene un funcionamiento similar a Apache Ant, pero con un sistema de construcción más simple. Además, una de sus características es que está listo para usarse en la red.
 El motor incluido en su núcleo puede dinámicamente descargar plugins de un repositorio, el mismo repositorio que provee acceso a muchas versiones de diferentes proyectos Open Source en Java, de Apache y otras organizaciones y desarrolladores.
 ### JENKINS
+![](https://www.bing.com/th?id=A36bb8469d6d9faae129d74c0eb731ab6&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
+
 Es un servidor de integración continua, gratuito, open-source y actualmente uno de los más utilizados para realizar esta integración continua. La base de Jenkins son las tareas, donde que se indica lo que hacer. Además, si los resultados no son los esperados o se detecta algún error, Jenkins directamente lo notificará al desarrollador para que lo soluciones.
 Otra ventaja que presenta es que además de ayudarnos a integrar el código periódicamente, también puede actuar como herramienta que sirve de enlace en todo el proceso de desarrollo.
 ### SUBVERSION
+![](https://www.bing.com/th?id=A9f9395fa3eb15806a54a7eb3a3285a54&w=110&h=110&c=7&rs=1&qlt=80&o=6&pid=SANGAM)
+
 Se trata de una herramienta de control de versiones Open Source basada en un repositorio con mucha semejanzas al que utilizan los sistemas de ficheros.
 Para que quede más claro, utiliza el concepto de revisión para guardar los cambios producidos en el repositorio. Cuando se realizan dos revisiones, esta herramienta solo guarda el conjunto de modificaciones (delta). De esta manera, puede optimizar al máximo el uso del espacio en el disco.
 Además, permite al usuario crear, copiar y borrar carpetas con la misma flexibilidad que si estuviera en un disco duro local.
