@@ -30,3 +30,4 @@ https://images.sftcdn.net/images/t_app-cover-l,f_auto/p/826250b0-9b37-11e6-8b3b-
 ### https://www.iebschool.com/blog/herramientas-desarrolladores-java-tecnologia/#gestion
 ### https://mappinggis.com/2019/07/lenguajes-de-programacion-para-realizar-ciencia-de-datos/
 ### https://cambiodigital-ol.com/2019/06/6-herramientas-que-facilitan-la-ciencia-de-datos/
+### https://www.programaenlinea.net/java-herramientas-indispensables/
