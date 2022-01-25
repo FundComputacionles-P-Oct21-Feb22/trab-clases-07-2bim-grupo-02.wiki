@@ -2,7 +2,7 @@
 # Herramientas que todo desarrollador de java debería utilizar
 A continuación, presentamos algunas de las herramientas más utilizadas por los desarrolladores java
 ## Herramientas SaaS de análisis de logs
-GoAccess es un software de código abierto que nos permitirá analizar en tiempo real todos los logs de diferentes servicios del sistema operativo donde lo instalemos. Gracias a esta herramienta, podremos tener bajo control los principales servicios web del sistema echando un vistazo a todos los logs.
+Son un software de código abierto que nos permitirá analizar en tiempo real todos los logs de diferentes servicios del sistema operativo donde lo instalemos. Gracias a esta herramienta, podremos tener bajo control los principales servicios web del sistema echando un vistazo a todos los logs.
 ### SPLUNK
 ![](https://www.bing.com/th?id=AMMS_fc96be34504f88a199b2f2ce03afe25a&w=110&h=110&c=7&rs=1&qlt=95&pcl=f9f9f9&o=6&cdv=1&pid=16.1)
 
